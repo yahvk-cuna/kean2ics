@@ -159,6 +159,7 @@ module Kean
                        .gsub(/Gehekai Hall/, 'GHK')
                        .gsub(/General Education Hall/, 'GEH')
                        .gsub(/Coll of Math, Sci & Tech/, 'CMST')
+                       .gsub(/College of Sci, Math & Tech/, 'CSMT')
           byday = meeting['Days'].map { WEEKDAYS[_1] }.join(',')
           e.rrule = Icalendar::Values::Recur.new(
             "FREQ=WEEKLY;UNTIL=#{(Date.strptime(meeting['EndDateString'], '%m/%d/%Y') + 1)
