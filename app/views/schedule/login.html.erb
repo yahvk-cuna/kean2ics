@@ -1,9 +1,7 @@
 <h1>Login</h1>
 <p><%= t(:introduction) %></p>
 <%= form_with url: schedule_login_path do |form| %>
-  <%= form.label :username %>:
-  <%= form.text_field :username %><br />
-  <%= form.label :password %>:
-  <%= form.password_field :password %><br />
+  <%= form.text_field :username, placeholder: true %><br />
+  <%= form.password_field :password, placeholder: true %><br />
   <%= form.submit t(:login) %>
 <% end %>
